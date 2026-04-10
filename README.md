@@ -1,12 +1,17 @@
 <div align="center">
 
-# ConZWNet-V2 Testing System
+[![CN 中文](https://img.shields.io/badge/CN-中文-red)](README.zh-CN.md)
+[![US English](https://img.shields.io/badge/US-English-blue)](README.md)
+
+# ConZWNet-V2 Research 🔬
+
+<img src="https://www.nufe.edu.cn/__local/4/44/4A/77CCDEE8C46A8DF241074190571_84A594DF_138DC.jpg" width="300">
 
 **A Unified Contrastive Learning Framework for Robust Image Zero-Watermarking**
 
 </div>
 
-> **Important Notice**  
+> ❗ **Important Notice**  
 > This tool is the official implementation of the paper *"ConZWNet-V2: A Unified Contrastive Learning Framework for Robust Image Zero-Watermarking"*.  
 > The source code will be fully released upon the paper's official acceptance. Stay tuned!
 
