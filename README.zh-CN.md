@@ -1,12 +1,17 @@
 <div align="center">
 
-# ConZWNet-V2 Testing System
+[![CN 中文](https://img.shields.io/badge/CN-中文-red)](README.zh-CN.md)
+[![US English](https://img.shields.io/badge/US-English-blue)](README.md)
+
+# ConZWNet-V2 Research 🔬
+
+<img src="https://www.nufe.edu.cn/__local/4/44/4A/77CCDEE8C46A8DF241074190571_84A594DF_138DC.jpg" width="300">
 
 **基于统一对比学习框架的鲁棒图像零水印验证工具**
 
 </div>
 
-> **重要声明**  
+> ❗ **重要声明**  
 > 本工具是论文 *"ConZWNet-V2: A Unified Contrastive Learning Framework for Robust Image Zero-Watermarking"* 的官方实现。  
 > 完整源代码将在论文正式接收后公开发布，敬请期待！
 
