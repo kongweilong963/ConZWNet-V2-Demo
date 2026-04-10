@@ -14,7 +14,7 @@
 
 1. **下载工具**  
    点击下方链接下载最新的 `zip` 压缩包：  
-   [ConZWNet-V2.zip](https://github.com/kongweilong963/ConZWNet-V2-Demo/releases/download/v1.0/ConZWNet-V2.zip)
+   [ConZWNet-V2-Demo.zip](https://github.com/kongweilong963/ConZWNet-V2-Demo/releases/download/v1.0/ConZWNet-V2-Demo.zip)
 
 2. **文件说明**  
    - `ConZWNet-V2.exe`：主程序，双击即可运行。  
