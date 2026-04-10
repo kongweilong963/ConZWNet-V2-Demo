@@ -14,7 +14,7 @@
 
 1. **Download the Tool**  
    Click the link below to download the latest `zip` file:  
-   [ConZWNet-V2.zip](https://github.com/hanhongxin1028/ConZWNetwork_Valid/releases/download/v2.0/ConZWNet-V2.zip)
+   [ConZWNet-V2-Demo.zip](https://github.com/kongweilong963/ConZWNet-V2-Demo/releases/download/v1.0/ConZWNet-V2-Demo.zip)
 
 2. **File Description**  
    - `ConZWNet-V2.exe`: The main executable file for running the tool.  
