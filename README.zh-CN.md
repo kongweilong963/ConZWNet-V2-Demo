@@ -1,0 +1,48 @@
+<div align="center">
+
+# ConZWNet-V2 Testing System
+
+**基于统一对比学习框架的鲁棒图像零水印验证工具**
+
+</div>
+
+> **重要声明**  
+> 本工具是论文 *"ConZWNet-V2: A Unified Contrastive Learning Framework for Robust Image Zero-Watermarking"* 的官方实现。  
+> 完整源代码将在论文正式接收后公开发布，敬请期待！
+
+## 使用说明
+
+1. **下载工具**  
+   点击下方链接下载最新的 `zip` 压缩包：  
+   [ConZWNet-V2.zip](https://github.com/kongweilong963/ConZWNet-V2-Demo/releases/download/v1.0/ConZWNet-V2.zip)
+
+2. **文件说明**  
+   - `ConZWNet-V2.exe`：主程序，双击即可运行。  
+   - `weights.pth`：预训练模型权重（需与 exe 放在同一目录下）。  
+   - `test_images/`：测试图片文件夹，包含可直接使用的样例图片。  
+   - `README.md`：英文使用说明。
+
+3. **使用步骤**  
+   - **第一步**：解压下载的 `zip` 文件。  
+   - **第二步**：确保 `weights.pth` 与 `ConZWNet-V2.exe` 在同一目录下。  
+   - **第三步**：双击打开 `ConZWNet-V2.exe`。  
+   - **第四步**：选择测试功能页：
+
+     | 功能页 | 输入 | 输出 |
+     |--------|------|------|
+     | **鲁棒性测试** | 宿主图像 + 版权图像 + 攻击类型 | `Pred Copyright Label` + `BCR` |
+     | **宿主可区分性** | 宿主图像1 + 宿主图像2 + 版权图像 | `NC` |
+     | **版权可区分性** | 宿主图像 + 版权图像1 + 版权图像2 | `NC` |
+
+   - **第五步**：上传对应图片（`test_images/` 文件夹中提供了测试样例）。  
+   - **第六步**：点击 `Run Test` 运行测试。  
+   - **第七步**：查看结果：  
+     - `Pred Copyright Label`：上传的版权图像标签。  
+     - `BCR`（比特正确率）：>= 0.90 表示零水印在攻击下保持鲁棒。  
+     - `NC`（归一化相关系数）：< 0.50 表示具有有效的可区分性。
+
+## 系统要求
+
+- Windows 10 / 11  
+- 无需 GPU（支持 CPU 推理）  
+- 无需安装 Python 环境
