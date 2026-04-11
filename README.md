@@ -46,6 +46,10 @@
      - `BCR` (Bit Correct Rate): Values >= 0.90 indicate robust watermark preservation under attack.  
      - `NC` (Normalized Correlation): Values < 0.50 indicate effective distinguishability.
 
+<img width="1217" height="938" alt="1" src="https://github.com/user-attachments/assets/7fac4a86-0a02-4694-98a6-5ed4eaf3a387" />
+<img width="1217" height="938" alt="image" src="https://github.com/user-attachments/assets/0fa037f4-77f2-4ce7-9e59-f50dfdc4906b" />
+<img width="1217" height="938" alt="image" src="https://github.com/user-attachments/assets/239fc902-7ed6-4e6b-b59d-878c6fc19065" />
+
 ## System Requirements
 
 - Windows 10 / 11  
