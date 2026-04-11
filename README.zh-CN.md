@@ -47,6 +47,8 @@
      - `NC`（归一化相关系数）：< 0.50 表示具有有效的可区分性。
 
 <img width="1217" height="938" alt="1" src="https://github.com/user-attachments/assets/7fac4a86-0a02-4694-98a6-5ed4eaf3a387" />
+<img width="1217" height="938" alt="image" src="https://github.com/user-attachments/assets/0fa037f4-77f2-4ce7-9e59-f50dfdc4906b" />
+<img width="1217" height="938" alt="image" src="https://github.com/user-attachments/assets/239fc902-7ed6-4e6b-b59d-878c6fc19065" />
 
 
 ## 系统要求
