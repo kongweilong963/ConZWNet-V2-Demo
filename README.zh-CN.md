@@ -46,6 +46,9 @@
      - `BCR`（比特正确率）：>= 0.90 表示零水印在攻击下保持鲁棒。  
      - `NC`（归一化相关系数）：< 0.50 表示具有有效的可区分性。
 
+<img width="1217" height="938" alt="1" src="https://github.com/user-attachments/assets/7fac4a86-0a02-4694-98a6-5ed4eaf3a387" />
+
+
 ## 系统要求
 
 - Windows 10 / 11  
